@@ -3,9 +3,10 @@
 from Bio.SeqUtils import MeltingTemp as mt
 import pickle as pickle
 import numpy as np
-import os,subprocess,time
+import os,subprocess,time,sys
 
 #import tools LibraryTools
+sys.path.append(r'C:\Users\Bogdan\Duble2xbb Dropbox\Bogdan Bintu\AllenLibraryDesign\LibraryDesign3')
 from LibraryTools import fastaread
 from LibraryTools import fastawrite
 from LibraryTools import constant_zero_dict
